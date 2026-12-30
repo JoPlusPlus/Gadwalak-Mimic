@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exam Finder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+    <div class="hero-inner">
+        <div class="logo">📘</div>
+        <h1>Exam Finder</h1>
+        <p>Enter your student number to see your exam schedule</p>
+    </div>
+</header>
+
+<main class="container">
+    <form id="searchForm" class="search-card" autocomplete="off">
+        <label for="num">Student number</label>
+        <div class="search-row">
+            <input id="num" type="text" placeholder="e.g. 2023170413" maxlength="20" required>
+            <button type="submit">
+                <span>Search</span>
+            </button>
+        </div>
+    </form>
+
+    <section id="result" aria-live="polite"></section>
+</main>
+
+<footer class="footer">
+    GadwalakMimic by <a href="https://github.com/JoPlusPlus" target="_blank">Youssef Hany</a>,
+    Inspired by <a href="https://github.com/muaiiad" target="_blank">Moayad Ali</a>
+</footer>
+
+<script>
+const form = document.getElementById('searchForm');
+const input = document.getElementById('num');
+const result = document.getElementById('result');
+
+const dayFormat = new Intl.DateTimeFormat('en-US', {
+    weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'
+});
+const timeFormat = new Intl.DateTimeFormat('en-US', {
+    hour: 'numeric', minute: '2-digit'
+});
+
+function esc(text) {
+    const div = document.createElement('div');
+    div.textContent = text ?? '';
+    return div.innerHTML;
+}
+
+function formatDuration(minutes) {
+    const h = Math.floor(minutes / 60);
+    const m = minutes % 60;
+    if (h && m) return `${h}h ${m}m`;
+    if (h) return `${h} hour${h > 1 ? 's' : ''}`;
+    return `${m} min`;
+}
+
+function showMessage(text, type) {
+    result.innerHTML = `<div class="message ${type}">${esc(text)}</div>`;
+}
+
+form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const number = input.value.trim();
+
+    // Only letters and digits, so the request can't reach other files
+    if (!/^[A-Za-z0-9]+$/.test(number)) {
+        showMessage('Please enter a valid student number.', 'error');
+        return;
+    }
+
+    result.innerHTML = '<div class="spinner"></div>';
+
+    try {
+        const response = await fetch(`data/${number}.json`, { cache: 'no-store' });
+
+        if (response.status === 404) {
+            showMessage('No student found with that number.', 'error');
+            return;
+        }
+        if (!response.ok) throw new Error(response.status);
+
+        render(await response.json());
+    } catch {
+        showMessage('Could not load results. Please try again.', 'error');
+    }
+});
+
+function render(student) {
+    let html = `
+        <div class="profile">
+            <div class="avatar">${esc(student.name.charAt(0))}</div>
+            <div class="profile-info">
+                <h2>${esc(student.name)}</h2>
+                <div class="chips">
+                    <span class="chip">ID ${esc(student.studentNumber)}</span>
+                    <span class="chip">Level ${esc(String(student.level))}</span>
+                    <span class="chip">${esc(student.department)}</span>
+                </div>
+            </div>
+        </div>
+        <h3 class="section-title">Your exams <span>${student.exams.length}</span></h3>
+        <div class="exam-grid">`;
+
+    for (const exam of student.exams) {
+        const when = new Date(exam.scheduledAt);
+        html += `
+            <article class="exam-card">
+                <div class="exam-top">
+                    <span class="code">${esc(exam.courseCode)}</span>
+                    <span class="duration">${formatDuration(exam.duration)}</span>
+                </div>
+                <h4>${esc(exam.courseName)}</h4>
+                <div class="meta">
+                    <div>📅 ${dayFormat.format(when)}</div>
+                    <div>🕒 ${timeFormat.format(when)}</div>
+                    <div>📍 ${esc(exam.location)}</div>
+                </div>
+            </article>`;
+    }
+
+    html += '</div>';
+    result.innerHTML = html;
+}
+</script>
+</body>
+</html>
