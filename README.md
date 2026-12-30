@@ -23,6 +23,12 @@ Current data:
 - One JSON file per student, so the page downloads only the file for the number that was searched.
 - Export of all students, or of a single student by passing the student number as an argument.
 
+## How It Works
+
+1. The search page checks that the input contains only letters and digits.
+2. It fetches `data/<studentNumber>.json`. A 404 response shows "No student found with that number."
+3. The page renders the student's profile and one card per exam, sorted by time.
+
 ## Data Pipeline
 
 1. **Convert the PDFs to Excel.** The attendance lists and the timetable were converted to `.xlsx` files, since the PDFs were messy to read.
@@ -36,6 +42,36 @@ Current data:
    - A row that lists several departments, such as `CS, IS, SC, CSys`, is split into one entry per department.
 5. **Handle second attempts.** Some students take an exam again with another department's group. If a course doesn't have an exam for the student's own department, the lookup falls back to an exam for that course in any department. This case is handled, so those enrollments still receive a time.
 6. **Export.** The export writes one JSON file per student to `wwwroot/data`.
+
+## Performance: Bulk Database Writes
+
+The data has thousands of rows (24,384 enrollments alone), so writes go through **EFCore.BulkExtensions** to stay fast:
+
+- **`BulkInsertAsync`** inserts many rows at once during seeding.
+- **`BulkUpdateAsync`** saves the exam time (`ScheduledAt`) and `Duration` on the enrollments in one operation.
+
+Measured timings:
+
+| Operation | Rows | Time |
+|---|---|---|
+| Insert enrollments | 24,384 | 671 ms |
+| Update enrollments | 24,384 | 979 ms |
+
+Both send rows in batches instead of one statement per row or a tracked `SaveChanges` over thousands of entities.
+
+## Technologies Used
+
+- **C# and .NET 10** (`net10.0`, with nullable reference types and implicit usings enabled).
+- **SQL Server** as the database.
+- **Entity Framework Core 10** (`Microsoft.EntityFrameworkCore.SqlServer`) for the database context, migrations, and queries. `Microsoft.EntityFrameworkCore.Design` and `Microsoft.EntityFrameworkCore.Tools` support the `dotnet ef` commands.
+- **EFCore.BulkExtensions.SqlServer** for fast bulk writes: `BulkInsertAsync` to insert rows while seeding, and `BulkUpdateAsync` to save the updated enrollments in one operation.
+- **ClosedXML** to read the Excel files.
+- **Microsoft.Extensions.Configuration.Json** to read `appsettings.json`.
+- **Microsoft.Extensions.Hosting** for the generic host.
+- **System.Text.Json** to write the student files.
+- **HTML, CSS, and vanilla JavaScript** for the search page, with no framework or build step.
+- **Python `http.server`** to preview `wwwroot` locally.
+- **Vercel** to host the static files.
 
 ## Project Structure
 
@@ -58,23 +94,26 @@ GadwalakMimic/
 - `Dtos/` keeps the export's row shape separate from the entities, so the export reads only the fields it needs.
 - `wwwroot/` is the only part that gets published. `index.html` fetches `data/<studentNumber>.json` with a relative path, so the page and the `data` folder must be served from the same root.
 
-## Technologies Used
+## Run Locally
 
-- **C# and .NET 10** (`net10.0`, with nullable reference types and implicit usings enabled).
-- **SQL Server** as the database.
-- **Entity Framework Core 10** (`Microsoft.EntityFrameworkCore.SqlServer`) for the database context, migrations, and queries. `Microsoft.EntityFrameworkCore.Design` and `Microsoft.EntityFrameworkCore.Tools` support the `dotnet ef` commands.
-- **EFCore.BulkExtensions.SqlServer** (`BulkUpdateAsync`) to save the updated enrollments in one operation.
-- **ClosedXML** to read the Excel files.
-- **Microsoft.Extensions.Configuration.Json** to read `appsettings.json`.
-- **Microsoft.Extensions.Hosting** for the generic host.
-- **System.Text.Json** to write the student files.
-- **HTML, CSS, and vanilla JavaScript** for the search page, with no framework or build step.
-- **Python `http.server`** to preview `wwwroot` locally.
-- **Vercel** to host the static files.
+**You need:** the .NET 10 SDK, SQL Server, and Python (only to preview the page).
 
-## How It Works
+1. Set your SQL Server connection string in `appsettings.json`.
+2. Make sure the Excel files are in the `excel/` folder.
+3. From the project folder (where the `.csproj` is), run:
 
-1. The search page checks that the input contains only letters and digits.
-2. It fetches `data/<studentNumber>.json`. A 404 response shows "No student found with that number."
-3. The page renders the student's profile and one card per exam, sorted by time.
+   ```bash
+   dotnet restore                        # installs all packages from the .csproj
+   dotnet tool install --global dotnet-ef   # once, if you don't have it
+   dotnet ef database update             # creates the database
+   dotnet run                            # seeds the data and exports the JSON files
+   ```
 
+4. Preview the search page:
+
+   ```bash
+   cd wwwroot
+   python -m http.server 8000
+   ```
+
+   Then open <http://localhost:8000>.

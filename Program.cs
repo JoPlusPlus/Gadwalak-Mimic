@@ -32,9 +32,12 @@ public class Program
         var db = scope.ServiceProvider.GetRequiredService<GadwalakDbContext>();
 
         // ====================================================================================================
+
+
+        //await Seed.DeleteAll(db);
+        await Seed.SeedAll(db);
+
         
-        await Seed.SeedStudent_Courses_Enrollments(db);
-        await Seed.SeedExamTime(db);
 
         string? onlyStudent = args.FirstOrDefault();
 

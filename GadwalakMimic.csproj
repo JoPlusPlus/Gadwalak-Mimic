@@ -72,6 +72,9 @@
     <None Update="excel\Computer Vision%28SC, CSys%29.xlsx">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
+    <None Update="excel\Courses.xlsx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
     <None Update="excel\Cyber Security %281%29%28IS%29.xlsx">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
