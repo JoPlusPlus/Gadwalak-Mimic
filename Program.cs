@@ -35,7 +35,7 @@ public class Program
         // ====================================================================================================
 
 
-        await Seed.DeleteAll(db);
+        //await Seed.DeleteAll(db);
         await Seed.SeedAll(db);
         
 

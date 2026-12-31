@@ -7,28 +7,28 @@
     {
       "courseCode": "CIS260",
       "courseName": "Logic Design",
-      "scheduledAt": "2027-01-04T02:30:00",
+      "scheduledAt": "2027-01-04T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 1 لجنة 5",
       "duration": 120
     },
     {
       "courseCode": "HUM204",
       "courseName": "Psychology",
-      "scheduledAt": "2027-01-10T02:30:00",
+      "scheduledAt": "2027-01-10T14:30:00",
       "location": "طرقة أمام قاعة 3 لجنة 24",
       "duration": 120
     },
     {
       "courseCode": "HUM113",
       "courseName": "Report Writing",
-      "scheduledAt": "2027-01-11T02:30:00",
+      "scheduledAt": "2027-01-11T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 2 لجنة 7",
       "duration": 120
     },
     {
       "courseCode": "BSC123",
       "courseName": "Probability \u0026 Statistics",
-      "scheduledAt": "2027-01-13T02:30:00",
+      "scheduledAt": "2027-01-13T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث حجرة 1 لجنة 28",
       "duration": 120
     }

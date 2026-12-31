@@ -7,35 +7,35 @@
     {
       "courseCode": "CIS353",
       "courseName": "Operating Systems",
-      "scheduledAt": "2027-01-02T02:30:00",
+      "scheduledAt": "2027-01-02T14:30:00",
       "location": "مبنى الامتحانات الدور الرابع قاعة 3 لجنة 53",
       "duration": 120
     },
     {
       "courseCode": "CIS260",
       "courseName": "Logic Design",
-      "scheduledAt": "2027-01-04T02:30:00",
+      "scheduledAt": "2027-01-04T14:30:00",
       "location": "مبنى الامتحانات الدور الرابع قاعة 2 لجنة 41",
       "duration": 120
     },
     {
       "courseCode": "CIS365",
       "courseName": "Computer Networks",
-      "scheduledAt": "2027-01-05T02:30:00",
+      "scheduledAt": "2027-01-05T14:30:00",
       "location": "مبنى الامتحانات الدور الرابع قاعة 3 لجنة 52",
       "duration": 120
     },
     {
       "courseCode": "HUM113",
       "courseName": "Report Writing",
-      "scheduledAt": "2027-01-11T02:30:00",
+      "scheduledAt": "2027-01-11T14:30:00",
       "location": "مبنى الامتحانات الدور الرابع قاعة 2 لجنة 41",
       "duration": 120
     },
     {
       "courseCode": "CIS290",
       "courseName": "System Analysis \u0026 Design",
-      "scheduledAt": "2027-01-12T02:30:00",
+      "scheduledAt": "2027-01-12T14:30:00",
       "location": "مبنى الامتحانات الدور الرابع قاعة 3 لجنة 53",
       "duration": 120
     }

@@ -7,28 +7,28 @@
     {
       "courseCode": "BSC121",
       "courseName": "Physics I",
-      "scheduledAt": "2026-12-30T02:30:00",
+      "scheduledAt": "2026-12-30T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث طرقة خلف قاعة 1 و 2 لجنة 14",
       "duration": 120
     },
     {
       "courseCode": "BSC221",
       "courseName": "Discrete Mathematics",
-      "scheduledAt": "2026-12-31T02:30:00",
+      "scheduledAt": "2026-12-31T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 1 لجنة 3",
       "duration": 120
     },
     {
       "courseCode": "CIS160",
       "courseName": "Introduction to Computer Sciences",
-      "scheduledAt": "2027-01-03T02:30:00",
+      "scheduledAt": "2027-01-03T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث طرقة خلف قاعة 1 و 2 لجنة 14",
       "duration": 120
     },
     {
       "courseCode": "HUM110",
       "courseName": "English Language I",
-      "scheduledAt": "2027-01-21T02:30:00",
+      "scheduledAt": "2027-01-21T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث طرقة خلف قاعة 1 و 2 لجنة 14",
       "duration": 120
     }

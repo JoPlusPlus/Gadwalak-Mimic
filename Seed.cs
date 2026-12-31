@@ -163,6 +163,7 @@ public class Seed
             string[] times = row.Cell(8).GetString().Split('–');
 
             TimeOnly startTime = TimeOnly.Parse(times[0]);
+            if (startTime.Hour < 8) startTime = startTime.AddHours(12);
 
 
             DateTime scheduledAt = date.ToDateTime(startTime);

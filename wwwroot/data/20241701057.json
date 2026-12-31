@@ -7,14 +7,14 @@
     {
       "courseCode": "CIS353",
       "courseName": "Operating Systems",
-      "scheduledAt": "2027-01-02T02:30:00",
+      "scheduledAt": "2027-01-02T14:30:00",
       "location": "مبنى الامتحانات الدور الرابع طرقة خلف قاعة 1 و 2 لجنة 44",
       "duration": 120
     },
     {
       "courseCode": "CIS365",
       "courseName": "Computer Networks",
-      "scheduledAt": "2027-01-05T02:30:00",
+      "scheduledAt": "2027-01-05T14:30:00",
       "location": "مبنى الامتحانات الدور الرابع قاعة 2 لجنة 41",
       "duration": 120
     },
@@ -28,21 +28,21 @@
     {
       "courseCode": "HUM113",
       "courseName": "Report Writing",
-      "scheduledAt": "2027-01-11T02:30:00",
+      "scheduledAt": "2027-01-11T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 1 لجنة 3",
       "duration": 120
     },
     {
       "courseCode": "CIS290",
       "courseName": "System Analysis \u0026 Design",
-      "scheduledAt": "2027-01-12T02:30:00",
+      "scheduledAt": "2027-01-12T14:30:00",
       "location": "مبنى الامتحانات الدور الرابع طرقة خلف قاعة 1 و 2 لجنة 44",
       "duration": 120
     },
     {
       "courseCode": "SCO321",
       "courseName": "Digital Signal Processing",
-      "scheduledAt": "2027-01-16T02:30:00",
+      "scheduledAt": "2027-01-16T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث حجرة 1 لجنة 28",
       "duration": 120
     }

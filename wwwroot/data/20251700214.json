@@ -7,35 +7,35 @@
     {
       "courseCode": "BSC221",
       "courseName": "Discrete Mathematics",
-      "scheduledAt": "2026-12-31T02:30:00",
+      "scheduledAt": "2026-12-31T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 19",
       "duration": 120
     },
     {
       "courseCode": "CIS260",
       "courseName": "Logic Design",
-      "scheduledAt": "2027-01-04T02:30:00",
+      "scheduledAt": "2027-01-04T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 18",
       "duration": 120
     },
     {
       "courseCode": "CIS250",
       "courseName": "Object-Oriented Programming",
-      "scheduledAt": "2027-01-09T02:30:00",
+      "scheduledAt": "2027-01-09T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 17",
       "duration": 120
     },
     {
       "courseCode": "CIS240",
       "courseName": "Statistical Analysis",
-      "scheduledAt": "2027-01-14T02:30:00",
+      "scheduledAt": "2027-01-14T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث طرقة خلف قاعة 1 و 2 لجنة 14",
       "duration": 120
     },
     {
       "courseCode": "CIS280",
       "courseName": "Database Management Systems",
-      "scheduledAt": "2027-01-18T02:30:00",
+      "scheduledAt": "2027-01-18T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث طرقة خلف قاعة 1 و 2 لجنة 15",
       "duration": 120
     }

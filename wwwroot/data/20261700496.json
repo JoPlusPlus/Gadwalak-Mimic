@@ -7,42 +7,42 @@
     {
       "courseCode": "BSC121",
       "courseName": "Physics I",
-      "scheduledAt": "2026-12-30T02:30:00",
+      "scheduledAt": "2026-12-30T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 23",
       "duration": 120
     },
     {
       "courseCode": "CIS160",
       "courseName": "Introduction to Computer Sciences",
-      "scheduledAt": "2027-01-03T02:30:00",
+      "scheduledAt": "2027-01-03T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 23",
       "duration": 120
     },
     {
       "courseCode": "HUM204",
       "courseName": "Psychology",
-      "scheduledAt": "2027-01-10T02:30:00",
+      "scheduledAt": "2027-01-10T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 21",
       "duration": 120
     },
     {
       "courseCode": "BSC123",
       "courseName": "Probability \u0026 Statistics",
-      "scheduledAt": "2027-01-13T02:30:00",
+      "scheduledAt": "2027-01-13T14:30:00",
       "location": "طرقة أمام قاعة 3 لجنة 24",
       "duration": 120
     },
     {
       "courseCode": "BSC122",
       "courseName": "Calculus I",
-      "scheduledAt": "2027-01-17T02:30:00",
+      "scheduledAt": "2027-01-17T14:30:00",
       "location": "طرقة أمام قاعة 3 لجنة 24",
       "duration": 120
     },
     {
       "courseCode": "HUM110",
       "courseName": "English Language I",
-      "scheduledAt": "2027-01-21T02:30:00",
+      "scheduledAt": "2027-01-21T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 23",
       "duration": 120
     }

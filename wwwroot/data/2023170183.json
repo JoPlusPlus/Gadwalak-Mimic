@@ -5,13 +5,6 @@
   "department": "CS",
   "exams": [
     {
-      "courseCode": "BSC221",
-      "courseName": "Discrete Mathematics",
-      "scheduledAt": "2026-12-31T02:30:00",
-      "location": "مبنى الامتحانات الدور الثالث قاعة 1 لجنة 1",
-      "duration": 120
-    },
-    {
       "courseCode": "SCO411",
       "courseName": "Neural Networks \u0026 Deep Learning",
       "scheduledAt": "2026-12-31T11:30:00",
@@ -19,9 +12,16 @@
       "duration": 120
     },
     {
+      "courseCode": "BSC221",
+      "courseName": "Discrete Mathematics",
+      "scheduledAt": "2026-12-31T14:30:00",
+      "location": "مبنى الامتحانات الدور الثالث قاعة 1 لجنة 1",
+      "duration": 120
+    },
+    {
       "courseCode": "CIS353",
       "courseName": "Operating Systems",
-      "scheduledAt": "2027-01-02T02:30:00",
+      "scheduledAt": "2027-01-02T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث طرقة خلف قاعة 1 و 2 لجنة 13",
       "duration": 120
     },

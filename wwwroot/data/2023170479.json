@@ -14,14 +14,14 @@
     {
       "courseCode": "HUM113",
       "courseName": "Report Writing",
-      "scheduledAt": "2027-01-11T02:30:00",
+      "scheduledAt": "2027-01-11T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 1 لجنة 1",
       "duration": 120
     },
     {
       "courseCode": "CIS290",
       "courseName": "System Analysis \u0026 Design",
-      "scheduledAt": "2027-01-12T02:30:00",
+      "scheduledAt": "2027-01-12T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 17",
       "duration": 120
     },

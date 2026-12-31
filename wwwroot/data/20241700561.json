@@ -7,21 +7,21 @@
     {
       "courseCode": "BSC221",
       "courseName": "Discrete Mathematics",
-      "scheduledAt": "2026-12-31T02:30:00",
+      "scheduledAt": "2026-12-31T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 1 لجنة 1",
       "duration": 120
     },
     {
       "courseCode": "CIS353",
       "courseName": "Operating Systems",
-      "scheduledAt": "2027-01-02T02:30:00",
+      "scheduledAt": "2027-01-02T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 17",
       "duration": 120
     },
     {
       "courseCode": "CIS365",
       "courseName": "Computer Networks",
-      "scheduledAt": "2027-01-05T02:30:00",
+      "scheduledAt": "2027-01-05T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث طرقة خلف قاعة 1 و 2 لجنة 15",
       "duration": 120
     },
@@ -35,7 +35,7 @@
     {
       "courseCode": "CIS290",
       "courseName": "System Analysis \u0026 Design",
-      "scheduledAt": "2027-01-12T02:30:00",
+      "scheduledAt": "2027-01-12T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 17",
       "duration": 120
     },

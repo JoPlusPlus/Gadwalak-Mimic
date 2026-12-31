@@ -7,42 +7,42 @@
     {
       "courseCode": "BSC221",
       "courseName": "Discrete Mathematics",
-      "scheduledAt": "2026-12-31T02:30:00",
+      "scheduledAt": "2026-12-31T14:30:00",
       "location": "مبنى الامتحانات الدور الرابع قاعة 1 لجنة 36",
       "duration": 120
     },
     {
       "courseCode": "CIS260",
       "courseName": "Logic Design",
-      "scheduledAt": "2027-01-04T02:30:00",
+      "scheduledAt": "2027-01-04T14:30:00",
       "location": "مبنى الامتحانات الدور الرابع قاعة 1 لجنة 35",
       "duration": 120
     },
     {
       "courseCode": "CIS250",
       "courseName": "Object-Oriented Programming",
-      "scheduledAt": "2027-01-09T02:30:00",
+      "scheduledAt": "2027-01-09T14:30:00",
       "location": "مبنى الامتحانات الدور الرابع قاعة 1 لجنة 35",
       "duration": 120
     },
     {
       "courseCode": "HUM113",
       "courseName": "Report Writing",
-      "scheduledAt": "2027-01-11T02:30:00",
+      "scheduledAt": "2027-01-11T14:30:00",
       "location": "مبنى الامتحانات الدور الرابع قاعة 1 لجنة 35",
       "duration": 120
     },
     {
       "courseCode": "CIS240",
       "courseName": "Statistical Analysis",
-      "scheduledAt": "2027-01-14T02:30:00",
+      "scheduledAt": "2027-01-14T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث حجرة 3 لجنة 30",
       "duration": 120
     },
     {
       "courseCode": "CIS280",
       "courseName": "Database Management Systems",
-      "scheduledAt": "2027-01-18T02:30:00",
+      "scheduledAt": "2027-01-18T14:30:00",
       "location": "مبنى الامتحانات الدور الرابع قاعة 1 لجنة 32",
       "duration": 120
     }

@@ -7,35 +7,35 @@
     {
       "courseCode": "BSC121",
       "courseName": "Physics I",
-      "scheduledAt": "2026-12-30T02:30:00",
+      "scheduledAt": "2026-12-30T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث حجرة 3 لجنة 30",
       "duration": 120
     },
     {
       "courseCode": "BSC221",
       "courseName": "Discrete Mathematics",
-      "scheduledAt": "2026-12-31T02:30:00",
+      "scheduledAt": "2026-12-31T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 2 لجنة 7",
       "duration": 120
     },
     {
       "courseCode": "HUM113",
       "courseName": "Report Writing",
-      "scheduledAt": "2027-01-11T02:30:00",
+      "scheduledAt": "2027-01-11T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث قاعة 2 لجنة 7",
       "duration": 120
     },
     {
       "courseCode": "BSC123",
       "courseName": "Probability \u0026 Statistics",
-      "scheduledAt": "2027-01-13T02:30:00",
+      "scheduledAt": "2027-01-13T14:30:00",
       "location": "مبنى الامتحانات الدور الرابع قاعة 1 لجنة 32",
       "duration": 120
     },
     {
       "courseCode": "HUM110",
       "courseName": "English Language I",
-      "scheduledAt": "2027-01-21T02:30:00",
+      "scheduledAt": "2027-01-21T14:30:00",
       "location": "مبنى الامتحانات الدور الثالث حجرة 2 لجنة 29",
       "duration": 120
     }
