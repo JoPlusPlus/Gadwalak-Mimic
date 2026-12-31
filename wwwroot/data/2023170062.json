@@ -1,1 +1,43 @@
-{"name":"\u0627\u062D\u0645\u062F \u0645\u062D\u0645\u0648\u062F \u0645\u062F\u062D\u062A \u0635\u0628\u062D\u064A","studentNumber":"2023170062","level":4,"department":"IS","exams":[{"courseCode":"INF423","courseName":"Cyber Security","scheduledAt":"2026-12-30T11:30:00","location":"(2) Hall 1","duration":120},{"courseCode":"INF416","courseName":"Human Computer Interactions","scheduledAt":"2027-01-03T11:30:00","location":"(2) Hall 1","duration":120},{"courseCode":"INF411","courseName":"Data Science I","scheduledAt":"2027-01-11T11:30:00","location":"(2) Hall 1","duration":120},{"courseCode":"INF421","courseName":"Mobile Computing \u0026 Development","scheduledAt":"2027-01-13T11:30:00","location":"(2) Hall 1","duration":120},{"courseCode":"INF415","courseName":"Software Design Patterns","scheduledAt":"2027-01-18T11:30:00","location":"Robot Lab","duration":120}]}
+{
+  "name": "احمد محمود مدحت صبحي",
+  "studentNumber": "2023170062",
+  "level": 4,
+  "department": "IS",
+  "exams": [
+    {
+      "courseCode": "INF423",
+      "courseName": "Cyber Security",
+      "scheduledAt": "2026-12-30T11:30:00",
+      "location": "(2) Hall 1",
+      "duration": 120
+    },
+    {
+      "courseCode": "INF416",
+      "courseName": "Human Computer Interactions",
+      "scheduledAt": "2027-01-03T11:30:00",
+      "location": "(2) Hall 1",
+      "duration": 120
+    },
+    {
+      "courseCode": "INF411",
+      "courseName": "Data Science I",
+      "scheduledAt": "2027-01-11T11:30:00",
+      "location": "(2) Hall 1",
+      "duration": 120
+    },
+    {
+      "courseCode": "INF421",
+      "courseName": "Mobile Computing \u0026 Development",
+      "scheduledAt": "2027-01-13T11:30:00",
+      "location": "(2) Hall 1",
+      "duration": 120
+    },
+    {
+      "courseCode": "INF415",
+      "courseName": "Software Design Patterns",
+      "scheduledAt": "2027-01-18T11:30:00",
+      "location": "Robot Lab",
+      "duration": 120
+    }
+  ]
+}

@@ -1,1 +1,50 @@
-{"name":"\u0646\u0627\u0631\u062F\u064A\u0646 \u0645\u064A\u0644\u0627\u062F \u0646\u062F\u0647\u0649 \u0639\u0645\u0627\u0634 \u0634\u0631\u0642\u0627\u0648\u0649","studentNumber":"20261701025","level":1,"department":"General","exams":[{"courseCode":"BSC121","courseName":"Physics I","scheduledAt":"2026-12-30T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0637\u0631\u0642\u0629 \u0627\u0644\u062D\u062C\u0631\u0627\u062A \u0644\u062C\u0646\u0629 48","duration":120},{"courseCode":"CIS160","courseName":"Introduction to Computer Sciences","scheduledAt":"2027-01-03T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0637\u0631\u0642\u0629 \u0627\u0644\u062D\u062C\u0631\u0627\u062A \u0644\u062C\u0646\u0629 48","duration":120},{"courseCode":"HUM204","courseName":"Psychology","scheduledAt":"2027-01-10T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0637\u0631\u0642\u0629 \u062E\u0644\u0641 \u0642\u0627\u0639\u0629 1 \u0648 2 \u0644\u062C\u0646\u0629 43","duration":120},{"courseCode":"BSC123","courseName":"Probability \u0026 Statistics","scheduledAt":"2027-01-13T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0637\u0631\u0642\u0629 \u0627\u0644\u062D\u062C\u0631\u0627\u062A \u0644\u062C\u0646\u0629 50","duration":120},{"courseCode":"BSC122","courseName":"Calculus I","scheduledAt":"2027-01-17T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0637\u0631\u0642\u0629 \u0627\u0644\u062D\u062C\u0631\u0627\u062A \u0644\u062C\u0646\u0629 48","duration":120},{"courseCode":"HUM110","courseName":"English Language I","scheduledAt":"2027-01-21T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0637\u0631\u0642\u0629 \u062E\u0644\u0641 \u0642\u0627\u0639\u0629 1 \u0648 2 \u0644\u062C\u0646\u0629 46","duration":120}]}
+{
+  "name": "ناردين ميلاد ندهى عماش شرقاوى",
+  "studentNumber": "20261701025",
+  "level": 1,
+  "department": "General",
+  "exams": [
+    {
+      "courseCode": "BSC121",
+      "courseName": "Physics I",
+      "scheduledAt": "2026-12-30T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع طرقة الحجرات لجنة 48",
+      "duration": 120
+    },
+    {
+      "courseCode": "CIS160",
+      "courseName": "Introduction to Computer Sciences",
+      "scheduledAt": "2027-01-03T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع طرقة الحجرات لجنة 48",
+      "duration": 120
+    },
+    {
+      "courseCode": "HUM204",
+      "courseName": "Psychology",
+      "scheduledAt": "2027-01-10T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع طرقة خلف قاعة 1 و 2 لجنة 43",
+      "duration": 120
+    },
+    {
+      "courseCode": "BSC123",
+      "courseName": "Probability \u0026 Statistics",
+      "scheduledAt": "2027-01-13T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع طرقة الحجرات لجنة 50",
+      "duration": 120
+    },
+    {
+      "courseCode": "BSC122",
+      "courseName": "Calculus I",
+      "scheduledAt": "2027-01-17T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع طرقة الحجرات لجنة 48",
+      "duration": 120
+    },
+    {
+      "courseCode": "HUM110",
+      "courseName": "English Language I",
+      "scheduledAt": "2027-01-21T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع طرقة خلف قاعة 1 و 2 لجنة 46",
+      "duration": 120
+    }
+  ]
+}

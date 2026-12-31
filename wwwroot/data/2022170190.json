@@ -1,1 +1,22 @@
-{"name":"\u0633\u0644\u0645\u0649 \u064A\u0627\u0633\u0631 \u0631\u0645\u0636\u0627\u0646 \u0627\u062D\u0645\u062F \u0639\u0637\u0627 \u0627\u0644\u0644\u0647","studentNumber":"2022170190","level":4,"department":"IS","exams":[{"courseCode":"CIS353","courseName":"Operating Systems","scheduledAt":"2027-01-02T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0642\u0627\u0639\u0629 2 \u0644\u062C\u0646\u0629 38","duration":120},{"courseCode":"CIS340","courseName":"Analysis \u0026 Design of Algorithms","scheduledAt":"2027-01-21T11:30:00","location":"Software Engineering Lab 2","duration":120}]}
+{
+  "name": "سلمى ياسر رمضان احمد عطا الله",
+  "studentNumber": "2022170190",
+  "level": 4,
+  "department": "IS",
+  "exams": [
+    {
+      "courseCode": "CIS353",
+      "courseName": "Operating Systems",
+      "scheduledAt": "2027-01-02T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع قاعة 2 لجنة 38",
+      "duration": 120
+    },
+    {
+      "courseCode": "CIS340",
+      "courseName": "Analysis \u0026 Design of Algorithms",
+      "scheduledAt": "2027-01-21T11:30:00",
+      "location": "Software Engineering Lab 2",
+      "duration": 120
+    }
+  ]
+}

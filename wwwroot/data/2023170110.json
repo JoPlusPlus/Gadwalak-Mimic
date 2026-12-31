@@ -1,1 +1,50 @@
-{"name":"\u0627\u0646\u0637\u0648\u0646\u064A\u0648\u0633 \u0641\u0627\u064A\u0632 \u0633\u0644\u0648\u0627\u0646\u0633 \u0635\u0647\u064A\u0648\u0646","studentNumber":"2023170110","level":4,"department":"CSys","exams":[{"courseCode":"CSY420","courseName":"Real Time Systems","scheduledAt":"2027-01-04T11:30:00","location":"Class 7","duration":120},{"courseCode":"SCO321","courseName":"Digital Signal Processing","scheduledAt":"2027-01-10T11:30:00","location":"CIS Lab 5","duration":120},{"courseCode":"HUM113","courseName":"Report Writing","scheduledAt":"2027-01-11T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u0642\u0627\u0639\u0629 1 \u0644\u062C\u0646\u0629 2","duration":120},{"courseCode":"INF421","courseName":"Mobile Computing \u0026 Development","scheduledAt":"2027-01-13T11:30:00","location":"Robot Lab","duration":120},{"courseCode":"CSC470","courseName":"Internet of Things","scheduledAt":"2027-01-16T11:30:00","location":"CIS Lab 2","duration":120},{"courseCode":"SCO322","courseName":"Machine Learning","scheduledAt":"2027-01-18T11:30:00","location":"(2) Genedy Hall","duration":120}]}
+{
+  "name": "انطونيوس فايز سلوانس صهيون",
+  "studentNumber": "2023170110",
+  "level": 4,
+  "department": "CSys",
+  "exams": [
+    {
+      "courseCode": "CSY420",
+      "courseName": "Real Time Systems",
+      "scheduledAt": "2027-01-04T11:30:00",
+      "location": "Class 7",
+      "duration": 120
+    },
+    {
+      "courseCode": "SCO321",
+      "courseName": "Digital Signal Processing",
+      "scheduledAt": "2027-01-10T11:30:00",
+      "location": "CIS Lab 5",
+      "duration": 120
+    },
+    {
+      "courseCode": "HUM113",
+      "courseName": "Report Writing",
+      "scheduledAt": "2027-01-11T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث قاعة 1 لجنة 2",
+      "duration": 120
+    },
+    {
+      "courseCode": "INF421",
+      "courseName": "Mobile Computing \u0026 Development",
+      "scheduledAt": "2027-01-13T11:30:00",
+      "location": "Robot Lab",
+      "duration": 120
+    },
+    {
+      "courseCode": "CSC470",
+      "courseName": "Internet of Things",
+      "scheduledAt": "2027-01-16T11:30:00",
+      "location": "CIS Lab 2",
+      "duration": 120
+    },
+    {
+      "courseCode": "SCO322",
+      "courseName": "Machine Learning",
+      "scheduledAt": "2027-01-18T11:30:00",
+      "location": "(2) Genedy Hall",
+      "duration": 120
+    }
+  ]
+}

@@ -1,1 +1,43 @@
-{"name":"\u0628\u0633\u0646\u062A \u0645\u062D\u0645\u062F \u0627\u0628\u0631\u0627\u0647\u064A\u0645 \u0639\u0628\u062F\u0627\u0644\u0645\u0639\u0628\u0648\u062F \u0645\u0635\u0637\u0641\u0649","studentNumber":"2023170140","level":4,"department":"CS","exams":[{"courseCode":"SCO411","courseName":"Neural Networks \u0026 Deep Learning","scheduledAt":"2026-12-31T11:30:00","location":"(3) Hall 1","duration":120},{"courseCode":"SCO321","courseName":"Digital Signal Processing","scheduledAt":"2027-01-04T11:30:00","location":"(3) Hall 1","duration":120},{"courseCode":"CSC470","courseName":"Internet of Things","scheduledAt":"2027-01-09T11:30:00","location":"(3) Hall 1","duration":120},{"courseCode":"CSC425","courseName":"Image Processing","scheduledAt":"2027-01-14T11:30:00","location":"(3) Hall 1","duration":120},{"courseCode":"CSC430","courseName":"Logic Programming","scheduledAt":"2027-01-18T11:30:00","location":"(3) Hall 1","duration":120}]}
+{
+  "name": "بسنت محمد ابراهيم عبدالمعبود مصطفى",
+  "studentNumber": "2023170140",
+  "level": 4,
+  "department": "CS",
+  "exams": [
+    {
+      "courseCode": "SCO411",
+      "courseName": "Neural Networks \u0026 Deep Learning",
+      "scheduledAt": "2026-12-31T11:30:00",
+      "location": "(3) Hall 1",
+      "duration": 120
+    },
+    {
+      "courseCode": "SCO321",
+      "courseName": "Digital Signal Processing",
+      "scheduledAt": "2027-01-04T11:30:00",
+      "location": "(3) Hall 1",
+      "duration": 120
+    },
+    {
+      "courseCode": "CSC470",
+      "courseName": "Internet of Things",
+      "scheduledAt": "2027-01-09T11:30:00",
+      "location": "(3) Hall 1",
+      "duration": 120
+    },
+    {
+      "courseCode": "CSC425",
+      "courseName": "Image Processing",
+      "scheduledAt": "2027-01-14T11:30:00",
+      "location": "(3) Hall 1",
+      "duration": 120
+    },
+    {
+      "courseCode": "CSC430",
+      "courseName": "Logic Programming",
+      "scheduledAt": "2027-01-18T11:30:00",
+      "location": "(3) Hall 1",
+      "duration": 120
+    }
+  ]
+}

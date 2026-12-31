@@ -1,4 +1,5 @@
-﻿using System.Text.Json;
+﻿using System.Diagnostics;
+using System.Text.Json;
 using GadwalakMimic.Data;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
@@ -21,9 +22,9 @@ public class Program
 
         var builder = Host.CreateApplicationBuilder();
 
-        builder.Logging.AddFilter("Microsoft.EntityFrameworkCore.Database.Command", LogLevel.Information);
+        builder.Logging.AddFilter("Microsoft.EntityFrameworkCore.Database.Command", LogLevel.Warning);
 
-        builder.Services.AddDbContext<GadwalakDbContext>(option => option.UseSqlServer(connectionString).EnableSensitiveDataLogging());
+        builder.Services.AddDbContext<GadwalakDbContext>(option => option.UseSqlServer(connectionString));
 
         var host = builder.Build();
 
@@ -34,19 +35,28 @@ public class Program
         // ====================================================================================================
 
 
-        //await Seed.DeleteAll(db);
+        await Seed.DeleteAll(db);
         await Seed.SeedAll(db);
-
         
 
-        string? onlyStudent = args.FirstOrDefault();
+
+
 
         var outputDir = @"E:\Backend(.NET)\Coding\GadwalakMimic\wwwroot\data";
         Directory.CreateDirectory(outputDir);
 
+        var options = new JsonSerializerOptions
+        {
+            WriteIndented = true,
+            Encoder = System.Text.Encodings.Web.JavaScriptEncoder
+            .Create(System.Text.Unicode.UnicodeRanges.All)
+        };
+
+
+        var stopwatch = Stopwatch.StartNew();
+
+        // load all enrollments
         var rows = await db.ExamEnrollments
-            .Where(e => e.ScheduledAt != null &&
-                        (onlyStudent == null || e.Student.StudentNumber == onlyStudent))
             .Select(e => new ExamEnrollmentDto
             {
                 StudentNumber = e.Student.StudentNumber,
@@ -61,6 +71,11 @@ public class Program
             })
             .ToListAsync();
 
+        stopwatch.Stop();
+        Console.WriteLine($"From (Program.Main) => Read {rows.Count} enrollments in {stopwatch.ElapsedMilliseconds} ms.");
+
+
+        // export one json per enrollment
         foreach (var group in rows.GroupBy(r => r.StudentNumber))
         {
             var first = group.First();
@@ -79,18 +94,13 @@ public class Program
                     location = x.Location,
                     duration = x.Duration
                 })
-            });
+            }, options);
 
             await File.WriteAllTextAsync(Path.Combine(outputDir, group.Key + ".json"), json);
         }
 
-        Console.WriteLine(onlyStudent == null
-            ? $"Exported {rows.Select(r => r.StudentNumber).Distinct().Count()} students."
-            : $"Exported student {onlyStudent}.");
-
-
-
-
+        Console.WriteLine($"From (Program.Main) => Exported {rows.Select(r => r.StudentNumber).Distinct().Count()} students.");
+        Console.ResetColor();
     }
 
 }

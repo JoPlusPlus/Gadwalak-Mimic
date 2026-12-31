@@ -1,1 +1,50 @@
-{"name":"\u062C\u0646\u0649 \u062D\u0633\u0627\u0645 \u0627\u062D\u0645\u062F \u0641\u062A\u062D \u0627\u0644\u0644\u0647 \u0627\u0644\u0641\u0636\u0627\u0644\u0649","studentNumber":"20251700183","level":2,"department":"General","exams":[{"courseCode":"BSC221","courseName":"Discrete Mathematics","scheduledAt":"2026-12-31T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u0642\u0627\u0639\u0629 3 \u0644\u062C\u0646\u0629 18","duration":120},{"courseCode":"CIS260","courseName":"Logic Design","scheduledAt":"2027-01-04T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u0642\u0627\u0639\u0629 3 \u0644\u062C\u0646\u0629 17","duration":120},{"courseCode":"CIS250","courseName":"Object-Oriented Programming","scheduledAt":"2027-01-09T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u0637\u0631\u0642\u0629 \u062E\u0644\u0641 \u0642\u0627\u0639\u0629 1 \u0648 2 \u0644\u062C\u0646\u0629 15","duration":120},{"courseCode":"HUM113","courseName":"Report Writing","scheduledAt":"2027-01-11T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u0642\u0627\u0639\u0629 3 \u0644\u062C\u0646\u0629 17","duration":120},{"courseCode":"CIS240","courseName":"Statistical Analysis","scheduledAt":"2027-01-14T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u0637\u0631\u0642\u0629 \u062E\u0644\u0641 \u0642\u0627\u0639\u0629 1 \u0648 2 \u0644\u062C\u0646\u0629 13","duration":120},{"courseCode":"CIS280","courseName":"Database Management Systems","scheduledAt":"2027-01-18T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u0637\u0631\u0642\u0629 \u062E\u0644\u0641 \u0642\u0627\u0639\u0629 1 \u0648 2 \u0644\u062C\u0646\u0629 14","duration":120}]}
+{
+  "name": "جنى حسام احمد فتح الله الفضالى",
+  "studentNumber": "20251700183",
+  "level": 2,
+  "department": "General",
+  "exams": [
+    {
+      "courseCode": "BSC221",
+      "courseName": "Discrete Mathematics",
+      "scheduledAt": "2026-12-31T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 18",
+      "duration": 120
+    },
+    {
+      "courseCode": "CIS260",
+      "courseName": "Logic Design",
+      "scheduledAt": "2027-01-04T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 17",
+      "duration": 120
+    },
+    {
+      "courseCode": "CIS250",
+      "courseName": "Object-Oriented Programming",
+      "scheduledAt": "2027-01-09T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث طرقة خلف قاعة 1 و 2 لجنة 15",
+      "duration": 120
+    },
+    {
+      "courseCode": "HUM113",
+      "courseName": "Report Writing",
+      "scheduledAt": "2027-01-11T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 17",
+      "duration": 120
+    },
+    {
+      "courseCode": "CIS240",
+      "courseName": "Statistical Analysis",
+      "scheduledAt": "2027-01-14T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث طرقة خلف قاعة 1 و 2 لجنة 13",
+      "duration": 120
+    },
+    {
+      "courseCode": "CIS280",
+      "courseName": "Database Management Systems",
+      "scheduledAt": "2027-01-18T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث طرقة خلف قاعة 1 و 2 لجنة 14",
+      "duration": 120
+    }
+  ]
+}

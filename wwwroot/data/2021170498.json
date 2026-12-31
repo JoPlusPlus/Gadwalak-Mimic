@@ -1,1 +1,43 @@
-{"name":"\u0645\u062D\u0645\u0648\u062F \u0645\u062D\u0645\u062F \u0645\u062D\u0645\u0648\u062F \u0633\u0644\u0627\u0645\u0647","studentNumber":"2021170498","level":4,"department":"CSys","exams":[{"courseCode":"CSY360","courseName":"Parallel and Distributed Architectures","scheduledAt":"2026-12-30T11:30:00","location":"CIS Lab 2","duration":120},{"courseCode":"CSY420","courseName":"Real Time Systems","scheduledAt":"2027-01-04T11:30:00","location":"Class 8","duration":120},{"courseCode":"SCO321","courseName":"Digital Signal Processing","scheduledAt":"2027-01-10T11:30:00","location":"CIS Lab 5","duration":120},{"courseCode":"CSY340","courseName":"Microprocessors \u0026 Interfacing","scheduledAt":"2027-01-17T11:30:00","location":"CIS Lab 1","duration":120},{"courseCode":"SCO322","courseName":"Machine Learning","scheduledAt":"2027-01-18T11:30:00","location":"(3) Genedy Hall","duration":120}]}
+{
+  "name": "محمود محمد محمود سلامه",
+  "studentNumber": "2021170498",
+  "level": 4,
+  "department": "CSys",
+  "exams": [
+    {
+      "courseCode": "CSY360",
+      "courseName": "Parallel and Distributed Architectures",
+      "scheduledAt": "2026-12-30T11:30:00",
+      "location": "CIS Lab 2",
+      "duration": 120
+    },
+    {
+      "courseCode": "CSY420",
+      "courseName": "Real Time Systems",
+      "scheduledAt": "2027-01-04T11:30:00",
+      "location": "Class 8",
+      "duration": 120
+    },
+    {
+      "courseCode": "SCO321",
+      "courseName": "Digital Signal Processing",
+      "scheduledAt": "2027-01-10T11:30:00",
+      "location": "CIS Lab 5",
+      "duration": 120
+    },
+    {
+      "courseCode": "CSY340",
+      "courseName": "Microprocessors \u0026 Interfacing",
+      "scheduledAt": "2027-01-17T11:30:00",
+      "location": "CIS Lab 1",
+      "duration": 120
+    },
+    {
+      "courseCode": "SCO322",
+      "courseName": "Machine Learning",
+      "scheduledAt": "2027-01-18T11:30:00",
+      "location": "(3) Genedy Hall",
+      "duration": 120
+    }
+  ]
+}

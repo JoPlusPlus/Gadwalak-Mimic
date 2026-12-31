@@ -1,1 +1,50 @@
-{"name":"\u0644\u064A\u0645 \u0639\u0628\u062F \u0627\u0644\u0644\u0647 \u0635\u0644\u0627\u062D \u0639\u0628\u062F \u0627\u0644\u0644\u0647","studentNumber":"20261701304","level":1,"department":"General","exams":[{"courseCode":"BSC121","courseName":"Physics I","scheduledAt":"2026-12-30T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0642\u0627\u0639\u0629 1 \u0644\u062C\u0646\u0629 34","duration":120},{"courseCode":"CIS160","courseName":"Introduction to Computer Sciences","scheduledAt":"2027-01-03T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0642\u0627\u0639\u0629 1 \u0644\u062C\u0646\u0629 34","duration":120},{"courseCode":"HUM204","courseName":"Psychology","scheduledAt":"2027-01-10T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u062D\u062C\u0631\u0629 3 \u0644\u062C\u0646\u0629 30","duration":120},{"courseCode":"BSC123","courseName":"Probability \u0026 Statistics","scheduledAt":"2027-01-13T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0642\u0627\u0639\u0629 1 \u0644\u062C\u0646\u0629 36","duration":120},{"courseCode":"BSC122","courseName":"Calculus I","scheduledAt":"2027-01-17T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0642\u0627\u0639\u0629 1 \u0644\u062C\u0646\u0629 35","duration":120},{"courseCode":"HUM110","courseName":"English Language I","scheduledAt":"2027-01-21T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0642\u0627\u0639\u0629 1 \u0644\u062C\u0646\u0629 32","duration":120}]}
+{
+  "name": "ليم عبد الله صلاح عبد الله",
+  "studentNumber": "20261701304",
+  "level": 1,
+  "department": "General",
+  "exams": [
+    {
+      "courseCode": "BSC121",
+      "courseName": "Physics I",
+      "scheduledAt": "2026-12-30T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع قاعة 1 لجنة 34",
+      "duration": 120
+    },
+    {
+      "courseCode": "CIS160",
+      "courseName": "Introduction to Computer Sciences",
+      "scheduledAt": "2027-01-03T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع قاعة 1 لجنة 34",
+      "duration": 120
+    },
+    {
+      "courseCode": "HUM204",
+      "courseName": "Psychology",
+      "scheduledAt": "2027-01-10T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث حجرة 3 لجنة 30",
+      "duration": 120
+    },
+    {
+      "courseCode": "BSC123",
+      "courseName": "Probability \u0026 Statistics",
+      "scheduledAt": "2027-01-13T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع قاعة 1 لجنة 36",
+      "duration": 120
+    },
+    {
+      "courseCode": "BSC122",
+      "courseName": "Calculus I",
+      "scheduledAt": "2027-01-17T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع قاعة 1 لجنة 35",
+      "duration": 120
+    },
+    {
+      "courseCode": "HUM110",
+      "courseName": "English Language I",
+      "scheduledAt": "2027-01-21T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع قاعة 1 لجنة 32",
+      "duration": 120
+    }
+  ]
+}

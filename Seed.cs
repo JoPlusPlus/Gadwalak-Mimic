@@ -22,7 +22,6 @@ public class Seed
         // seed Students
         foreach (var filePath in excelFiles)
         {
-            Console.WriteLine($"File: {System.IO.Path.GetFileName(filePath)}");
 
             using var workbook = new XLWorkbook(filePath);
 
@@ -48,7 +47,10 @@ public class Seed
                 }
             }
         }
+        var stopwatch = Stopwatch.StartNew();
         await db.BulkInsertAsync(studnetsList);
+        stopwatch.Stop();
+        Console.WriteLine($"From (Seed.Students) => Inserted {studnetsList.Count} student in {stopwatch.ElapsedMilliseconds} ms.");
 
     }
 
@@ -75,7 +77,11 @@ public class Seed
                 coursesList.Add(new Course(courseName, courseCode));
             }
         }
+        
+        var stopwatch = Stopwatch.StartNew();
         await db.BulkInsertAsync(coursesList);
+        stopwatch.Stop();
+        Console.WriteLine($"From (Seed.Courses) => Inserted {coursesList.Count} course in {stopwatch.ElapsedMilliseconds} ms.");
     }
     async private static Task Enrollments(GadwalakDbContext db, List<ExamEnrollment> enrollmentsList)
     {
@@ -97,8 +103,6 @@ public class Seed
         // Read the data (to get the inserted student,course ids)
         foreach (var filePath in excelFiles)
         {
-            Console.WriteLine($"File: {System.IO.Path.GetFileName(filePath)}");
-
             using var workbook = new XLWorkbook(filePath);
 
             var worksheet = workbook.Worksheet("Students");
@@ -126,10 +130,8 @@ public class Seed
         var stopwatch = Stopwatch.StartNew();
 
         await db.BulkInsertAsync(enrollmentsList);
-
         stopwatch.Stop();
-
-        Console.WriteLine($"Inserted {enrollmentsList.Count} enrollments in {stopwatch.ElapsedMilliseconds} ms");
+        Console.WriteLine($"From (Seed.ExamEnrollments) => Inserted {enrollmentsList.Count} enrollment in {stopwatch.ElapsedMilliseconds} ms");
     }
 
     async private static Task SeedExamTime(GadwalakDbContext db)
@@ -222,16 +224,15 @@ public class Seed
 
 
         }
-        var stopwatch = Stopwatch.StartNew();
         // 3. save 
+        var stopwatch = Stopwatch.StartNew();
+
         await db.BulkUpdateAsync(enrollments);
 
         stopwatch.Stop();
+        Console.WriteLine($"From (Seed.SeedExamTime) => Updated {enrollments.Count} enrollments in {stopwatch.ElapsedMilliseconds} ms");
 
-        Console.WriteLine($"Updated {enrollments.Count} enrollments in {stopwatch.ElapsedMilliseconds} ms");
-
-        Console.WriteLine($"Missing enrollments = {missing}\n\n");
-
+        Console.WriteLine($"From (Seed.SeedExamTime) => Missing enrollments = {missing}\n\n");
         foreach (var item in missingEnrollments)
         {
             Console.WriteLine($"CourseCode = {item.CourseCode}, Department = {item.Department}, Level = {item.Level}, StudentNumber = {item.StudentNumber}");

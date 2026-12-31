@@ -1,1 +1,43 @@
-{"name":"\u0639\u0628\u062F \u0627\u0644\u062D\u0645\u064A\u062F \u062E\u0627\u0644\u062F \u062D\u0633\u0646 \u0627\u0644\u0632\u0628\u064A\u0631","studentNumber":"2023170829","level":1,"department":"General","exams":[{"courseCode":"BSC121","courseName":"Physics I","scheduledAt":"2026-12-30T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u0642\u0627\u0639\u0629 3 \u0644\u062C\u0646\u0629 23","duration":120},{"courseCode":"CIS160","courseName":"Introduction to Computer Sciences","scheduledAt":"2027-01-03T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u0642\u0627\u0639\u0629 3 \u0644\u062C\u0646\u0629 23","duration":120},{"courseCode":"BSC123","courseName":"Probability \u0026 Statistics","scheduledAt":"2027-01-13T02:30:00","location":"\u0637\u0631\u0642\u0629 \u0623\u0645\u0627\u0645 \u0642\u0627\u0639\u0629 3 \u0644\u062C\u0646\u0629 24","duration":120},{"courseCode":"BSC122","courseName":"Calculus I","scheduledAt":"2027-01-17T02:30:00","location":"\u0637\u0631\u0642\u0629 \u0623\u0645\u0627\u0645 \u0642\u0627\u0639\u0629 3 \u0644\u062C\u0646\u0629 24","duration":120},{"courseCode":"HUM110","courseName":"English Language I","scheduledAt":"2027-01-21T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u0642\u0627\u0639\u0629 3 \u0644\u062C\u0646\u0629 23","duration":120}]}
+{
+  "name": "عبد الحميد خالد حسن الزبير",
+  "studentNumber": "2023170829",
+  "level": 1,
+  "department": "General",
+  "exams": [
+    {
+      "courseCode": "BSC121",
+      "courseName": "Physics I",
+      "scheduledAt": "2026-12-30T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 23",
+      "duration": 120
+    },
+    {
+      "courseCode": "CIS160",
+      "courseName": "Introduction to Computer Sciences",
+      "scheduledAt": "2027-01-03T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 23",
+      "duration": 120
+    },
+    {
+      "courseCode": "BSC123",
+      "courseName": "Probability \u0026 Statistics",
+      "scheduledAt": "2027-01-13T02:30:00",
+      "location": "طرقة أمام قاعة 3 لجنة 24",
+      "duration": 120
+    },
+    {
+      "courseCode": "BSC122",
+      "courseName": "Calculus I",
+      "scheduledAt": "2027-01-17T02:30:00",
+      "location": "طرقة أمام قاعة 3 لجنة 24",
+      "duration": 120
+    },
+    {
+      "courseCode": "HUM110",
+      "courseName": "English Language I",
+      "scheduledAt": "2027-01-21T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 23",
+      "duration": 120
+    }
+  ]
+}

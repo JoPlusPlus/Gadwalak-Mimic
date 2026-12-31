@@ -1,1 +1,36 @@
-{"name":"\u0639\u0645\u0631 \u062C\u0645\u0627\u0644 \u0628\u0634\u0627\u0631\u0649 \u0645\u062D\u0645\u062F \u0645\u0646\u0635\u0648\u0631","studentNumber":"2023170387","level":3,"department":"CSys","exams":[{"courseCode":"CIS353","courseName":"Operating Systems","scheduledAt":"2027-01-02T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u0642\u0627\u0639\u0629 3 \u0644\u062C\u0646\u0629 17","duration":120},{"courseCode":"CIS250","courseName":"Object-Oriented Programming","scheduledAt":"2027-01-09T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u0642\u0627\u0639\u0629 1 \u0644\u062C\u0646\u0629 1","duration":120},{"courseCode":"CIS290","courseName":"System Analysis \u0026 Design","scheduledAt":"2027-01-12T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u0642\u0627\u0639\u0629 3 \u0644\u062C\u0646\u0629 17","duration":120},{"courseCode":"CIS280","courseName":"Database Management Systems","scheduledAt":"2027-01-18T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u062B\u0627\u0644\u062B \u0642\u0627\u0639\u0629 1 \u0644\u062C\u0646\u0629 1","duration":120}]}
+{
+  "name": "عمر جمال بشارى محمد منصور",
+  "studentNumber": "2023170387",
+  "level": 3,
+  "department": "CSys",
+  "exams": [
+    {
+      "courseCode": "CIS353",
+      "courseName": "Operating Systems",
+      "scheduledAt": "2027-01-02T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 17",
+      "duration": 120
+    },
+    {
+      "courseCode": "CIS250",
+      "courseName": "Object-Oriented Programming",
+      "scheduledAt": "2027-01-09T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث قاعة 1 لجنة 1",
+      "duration": 120
+    },
+    {
+      "courseCode": "CIS290",
+      "courseName": "System Analysis \u0026 Design",
+      "scheduledAt": "2027-01-12T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث قاعة 3 لجنة 17",
+      "duration": 120
+    },
+    {
+      "courseCode": "CIS280",
+      "courseName": "Database Management Systems",
+      "scheduledAt": "2027-01-18T02:30:00",
+      "location": "مبنى الامتحانات الدور الثالث قاعة 1 لجنة 1",
+      "duration": 120
+    }
+  ]
+}

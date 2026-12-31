@@ -1,1 +1,43 @@
-{"name":"\u064A\u0648\u0633\u0641 \u0648\u0627\u0626\u0644 \u0645\u0635\u0637\u0641\u064A \u0628\u062F\u0631 \u0627\u0644\u062F\u064A\u0646 \u0645\u0635\u0637\u0641\u064A","studentNumber":"20241701048","level":3,"department":"IS","exams":[{"courseCode":"CIS353","courseName":"Operating Systems","scheduledAt":"2027-01-02T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0642\u0627\u0639\u0629 1 \u0644\u062C\u0646\u0629 36","duration":120},{"courseCode":"CIS365","courseName":"Computer Networks","scheduledAt":"2027-01-05T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0642\u0627\u0639\u0629 1 \u0644\u062C\u0646\u0629 33","duration":120},{"courseCode":"INF312","courseName":"Statistical Inference","scheduledAt":"2027-01-10T02:30:00","location":"(3) Genedy Hall","duration":120},{"courseCode":"CIS290","courseName":"System Analysis \u0026 Design","scheduledAt":"2027-01-12T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0642\u0627\u0639\u0629 1 \u0644\u062C\u0646\u0629 35","duration":120},{"courseCode":"INF311","courseName":"Data Mining","scheduledAt":"2027-01-16T02:30:00","location":"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062F\u0648\u0631 \u0627\u0644\u0631\u0627\u0628\u0639 \u0637\u0631\u0642\u0629 \u062E\u0644\u0641 \u0642\u0627\u0639\u0629 1 \u0648 2 \u0644\u062C\u0646\u0629 45","duration":120}]}
+{
+  "name": "يوسف وائل مصطفي بدر الدين مصطفي",
+  "studentNumber": "20241701048",
+  "level": 3,
+  "department": "IS",
+  "exams": [
+    {
+      "courseCode": "CIS353",
+      "courseName": "Operating Systems",
+      "scheduledAt": "2027-01-02T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع قاعة 1 لجنة 36",
+      "duration": 120
+    },
+    {
+      "courseCode": "CIS365",
+      "courseName": "Computer Networks",
+      "scheduledAt": "2027-01-05T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع قاعة 1 لجنة 33",
+      "duration": 120
+    },
+    {
+      "courseCode": "INF312",
+      "courseName": "Statistical Inference",
+      "scheduledAt": "2027-01-10T02:30:00",
+      "location": "(3) Genedy Hall",
+      "duration": 120
+    },
+    {
+      "courseCode": "CIS290",
+      "courseName": "System Analysis \u0026 Design",
+      "scheduledAt": "2027-01-12T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع قاعة 1 لجنة 35",
+      "duration": 120
+    },
+    {
+      "courseCode": "INF311",
+      "courseName": "Data Mining",
+      "scheduledAt": "2027-01-16T02:30:00",
+      "location": "مبنى الامتحانات الدور الرابع طرقة خلف قاعة 1 و 2 لجنة 45",
+      "duration": 120
+    }
+  ]
+}
