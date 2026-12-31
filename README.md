@@ -90,7 +90,6 @@ GadwalakMimic/
 ```
 
 - `Entities/` holds the tables. `ExamEnrollment` has a nullable `ScheduledAt` and a `Duration`, which the exam time import fills in.
-- `Dtos/` keeps the export's row shape separate from the entities, so the export reads only the fields it needs.
 - `wwwroot/` is the only part that gets published. `index.html` fetches `data/<studentNumber>.json` with a relative path, so the page and the `data` folder must be served from the same root.
 
 ## Run Locally
