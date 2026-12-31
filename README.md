@@ -80,10 +80,9 @@ GadwalakMimic/
 ├── Program.cs            Runs the seed functions and the JSON export
 ├── Data/                 EF Core DbContext
 ├── Entities/             Student, Course, ExamEnrollment
-├── Dtos/                 ExamEnrollmentDto, the flat row used by the export
 ├── Migrations/           EF Core migrations for the database schema
 ├── excel/
-│   └── Final_Exams_Fall_2026.xlsx   Timetable used by SeedExamTime
+│   └── Courses.xlsx   Timetable used by SeedExamTime
 └── wwwroot/              Static frontend, published as-is
     ├── index.html        Search page
     ├── style.css         Responsive styles
