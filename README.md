@@ -2,7 +2,9 @@
 
 Exam lookup for the Fall 2026 final exams of the Faculty of Computer and Information Sciences, Ain Shams University. A student enters their student number and sees their assigned exams with the date, time, duration, and location.
 
-**Live app:** [Gadwalak-mimic](https://gadwalak-mimic-alpha.vercel.app/)
+**Live app:** [Gadwalak-mimic](https://gadwalak-mimic-alpha.vercel.app/)<br>
+**View LinkedIn Post:** [Here](https://lnkd.in/p/ea9gGSQi)  
+
 
 ## Background
 
