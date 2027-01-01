@@ -77,7 +77,86 @@ async function loadGroup() {
         if (!response.ok) throw new Error(response.status);
         return response.json();
     }));
-    result.innerHTML = students.map(s => `<div style="margin-bottom: 36px">${render(s)}</div>`).join('');
+    showScene(students);
+}
+
+const sqCss = `
+.sq{position:fixed;inset:0;z-index:99;overflow:auto;color:#fff;text-align:center;padding:64px 16px;
+ background:radial-gradient(circle at 20% 10%,#4c1d95,transparent 55%),radial-gradient(circle at 90% 80%,#9d174d,transparent 50%),#0b0720}
+.sq h2{font:700 clamp(2.4rem,9vw,5rem)/1.1 Georgia,serif;margin:0;background:linear-gradient(90deg,#fde68a,#f9a8d4,#a5b4fc,#fde68a);
+ background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sqShine 6s linear infinite}
+.sq p{opacity:.85;margin:12px auto 40px;max-width:520px}
+.sq-wall{display:flex;flex-wrap:wrap;justify-content:center;gap:28px;max-width:1100px;margin:auto}
+.sq-card{width:min(300px,100%);padding:24px 18px;border-radius:28px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+ box-shadow:0 0 40px rgba(244,114,182,.25);animation:sqIn .8s both;transition:transform .3s}
+.sq-card:hover{transform:translateY(-8px) rotate(-1deg)}
+.sq-orb{width:84px;height:84px;margin:auto;border-radius:50%;display:grid;place-items:center;font-size:2.2rem;
+ background:conic-gradient(#fde68a,#f472b6,#818cf8,#fde68a);color:#1e1b4b;font-weight:700}
+.sq-card h3{margin:14px 0 2px;font-size:1.5rem}
+.sq-card small{display:block;opacity:.7}
+.sq-card em{display:block;margin:12px 0;color:#fde68a}
+.sq-card summary{cursor:pointer;font-weight:600}
+.sq-card li{list-style:none;text-align:start;padding:8px 0;border-top:1px solid rgba(255,255,255,.15);font-size:.85rem}
+.sq-card ul{padding:0;margin:10px 0 0}
+.sq-x{position:fixed;top:14px;right:14px;z-index:1;border:0;border-radius:99px;padding:10px 16px;cursor:pointer;background:#fff;color:#1e1b4b}
+.sq-fall{position:fixed;top:-40px;pointer-events:none;animation:sqFall linear infinite}
+@keyframes sqShine{to{background-position:300%}}
+@keyframes sqIn{from{opacity:0;transform:translateY(60px) scale(.85)}}
+@keyframes sqFall{to{transform:translateY(110vh) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.sq *{animation:none!important}.sq h2{color:#fde68a}.sq-fall{display:none}}
+`;
+
+const sqLines = [
+    'Made the hard days lighter.', 'The reason group study was fun.', 'Irreplaceable, honestly.',
+    'Always one message away.', 'Proof that good people exist.', 'Brings the good energy.', 'College was better with you.'
+];
+
+const clock = when => timeFormat.formatToParts(when)
+    .filter(p => p.type !== 'dayPeriod').map(p => p.value).join('').trim();
+
+function sqCard(student, i, line) {
+    const parts = student.name.trim().split(/\s+/);
+    const first = parts[0] === 'عبد' ? parts.slice(0, 2).join(' ') : parts[0];
+    const exams = student.exams.map(x => {
+        const when = new Date(x.scheduledAt);
+        return `<li><b>${esc(x.courseName)}</b><br>${dayFormat.format(when)} · ${clock(when)}<br>${esc(x.location)}</li>`;
+    }).join('');
+    return `<article class="sq-card" style="animation-delay:${i * 0.18}s">
+        <div class="sq-orb">${esc(first.charAt(0))}</div>
+        <h3 dir="auto">${esc(first)}</h3>
+        <small dir="auto">${esc(student.name)}</small>
+        <em>${line}</em>
+        <details><summary>Good luck in your ${student.exams.length} exams ✨</summary><ul>${exams}</ul></details>
+    </article>`;
+}
+
+function showScene(students) {
+    const lines = shuffle(sqLines);
+    const falling = Array.from({ length: 24 }, () =>
+        `<span class="sq-fall" style="left:${Math.random() * 100}%;font-size:${12 + Math.random() * 18}px;animation-duration:${7 + Math.random() * 8}s;animation-delay:-${Math.random() * 10}s">${shuffle(['💜', '✨', '⭐', '🌸'])[0]}</span>`).join('');
+
+    const scene = document.createElement('div');
+    scene.className = 'sq';
+    scene.innerHTML = `<style>${sqCss}</style>${falling}
+        <button class="sq-x" type="button">✕ Close</button>
+        <h2>My People</h2>
+        <p>Seven names, one story. Thank you for every laugh, every late night and every "did you study?" 💜</p>
+        <div class="sq-wall">${students.map((s, i) => sqCard(s, i, lines[i])).join('')}</div>
+        <p style="margin-top:48px">Whatever the grades say, I already won. 🤍</p>`;
+
+    const close = () => {
+        scene.remove();
+        document.body.style.overflow = '';
+        document.removeEventListener('keydown', onKey);
+        result.innerHTML = '';
+        input.value = '';
+    };
+    const onKey = e => { if (e.key === 'Escape') close(); };
+    scene.querySelector('.sq-x').onclick = close;
+    document.addEventListener('keydown', onKey);
+    document.body.style.overflow = 'hidden';
+    document.body.appendChild(scene);
+    result.innerHTML = '';
 }
 
 function showMessage(text, type) {
