@@ -84,7 +84,8 @@ GadwalakMimic/
 ├── Entities/             Student, Course, ExamEnrollment
 ├── Migrations/           EF Core migrations for the database schema
 ├── excel/
-│   └── Courses.xlsx   Timetable used by SeedExamTime
+│   ├── Students/         Student lists, used for unique students and their course enrollments
+│   └── Courses.xlsx      Timetable, used for unique courses and ExamEnrollment times
 └── wwwroot/              Static frontend, published as-is
     ├── index.html        Search page
     ├── style.css         Responsive styles
