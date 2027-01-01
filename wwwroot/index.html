@@ -51,6 +51,14 @@ function esc(text) {
     return div.innerHTML;
 }
 
+// Hall on one line, committee number on the next, so Arabic and English don't mix
+function formatLocation(location) {
+    return (location ?? '')
+        .split(/(?=لجنة)/)
+        .map(part => `<div dir="auto">${esc(part.trim())}</div>`)
+        .join('');
+}
+
 function formatDuration(minutes) {
     const h = Math.floor(minutes / 60);
     const m = minutes % 60;
@@ -119,7 +127,7 @@ function sqCard(student, i, line) {
     const first = parts[0] === 'عبد' ? parts.slice(0, 2).join(' ') : parts[0];
     const exams = student.exams.map(x => {
         const when = new Date(x.scheduledAt);
-        return `<li><b>${esc(x.courseName)}</b><br>${dayFormat.format(when)} · ${clock(when)}<br>${esc(x.location)}</li>`;
+        return `<li><b>${esc(x.courseName)}</b><br>${dayFormat.format(when)} · ${clock(when)}<br>${formatLocation(x.location)}</li>`;
     }).join('');
     return `<article class="sq-card" style="animation-delay:${i * 0.18}s">
         <div class="sq-orb">${esc(first.charAt(0))}</div>
@@ -223,7 +231,7 @@ function render(student) {
                 <div class="meta">
                     <div>📅 ${dayFormat.format(when)}</div>
                     <div>🕒 ${timeFormat.format(when)}</div>
-                    <div>📍 ${esc(exam.location)}</div>
+                    <div style="display:flex; gap:6px">📍 <div>${formatLocation(exam.location)}</div></div>
                 </div>
             </article>`;
     }
