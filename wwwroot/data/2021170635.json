@@ -8,7 +8,7 @@
       "courseCode": "CSC420",
       "courseName": "Theory of Computation",
       "scheduledAt": "2026-12-31T11:30:00",
-      "location": "Class 7",
+      "location": "Class 7 لجنة رقم 1",
       "duration": 120
     },
     {
@@ -22,21 +22,21 @@
       "courseCode": "SCO436",
       "courseName": "Computer Animation",
       "scheduledAt": "2027-01-09T11:30:00",
-      "location": "CIS Lab 7",
+      "location": "CIS Lab 7 لجنة رقم 1",
       "duration": 120
     },
     {
       "courseCode": "INF423",
       "courseName": "Cyber Security",
       "scheduledAt": "2027-01-11T11:30:00",
-      "location": "Class 7",
+      "location": "Class 7 لجنة رقم 1",
       "duration": 120
     },
     {
       "courseCode": "CSC425",
       "courseName": "Image Processing",
       "scheduledAt": "2027-01-14T11:30:00",
-      "location": "Class 6",
+      "location": "Class 6 لجنة رقم 13",
       "duration": 120
     }
   ]

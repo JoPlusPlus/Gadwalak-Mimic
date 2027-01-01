@@ -8,21 +8,21 @@
       "courseCode": "CSY410",
       "courseName": "Computer and Network Security",
       "scheduledAt": "2026-12-30T11:30:00",
-      "location": "Electronics Lab",
+      "location": "Electronics Lab لجنة رقم 1",
       "duration": 120
     },
     {
       "courseCode": "SCO411",
       "courseName": "Neural Networks \u0026 Deep Learning",
       "scheduledAt": "2026-12-31T11:30:00",
-      "location": "Physics Lab",
+      "location": "Physics Lab لجنة رقم 5",
       "duration": 120
     },
     {
       "courseCode": "SCO421",
       "courseName": "Computer Vision",
       "scheduledAt": "2027-01-04T11:30:00",
-      "location": "HP Lab",
+      "location": "HP Lab لجنة رقم 6",
       "duration": 120
     },
     {

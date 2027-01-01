@@ -8,14 +8,14 @@
       "courseCode": "CSY360",
       "courseName": "Parallel and Distributed Architectures",
       "scheduledAt": "2026-12-30T11:30:00",
-      "location": "Robot Lab",
+      "location": "Robot Lab لجنة رقم 1",
       "duration": 120
     },
     {
       "courseCode": "CSY420",
       "courseName": "Real Time Systems",
       "scheduledAt": "2027-01-04T11:30:00",
-      "location": "Class 7",
+      "location": "Class 7 كشف 1",
       "duration": 120
     }
   ]

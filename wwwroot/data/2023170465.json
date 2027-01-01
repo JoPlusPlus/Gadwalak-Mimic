@@ -8,35 +8,35 @@
       "courseCode": "INF423",
       "courseName": "Cyber Security",
       "scheduledAt": "2026-12-30T11:30:00",
-      "location": "SC",
+      "location": "SC لجنة رقم 9",
       "duration": 120
     },
     {
       "courseCode": "INF416",
       "courseName": "Human Computer Interactions",
       "scheduledAt": "2027-01-03T11:30:00",
-      "location": "Robot Lab",
+      "location": "Robot Lab لجنة رقم 9",
       "duration": 120
     },
     {
       "courseCode": "INF411",
       "courseName": "Data Science I",
       "scheduledAt": "2027-01-11T11:30:00",
-      "location": "CIS Lab 2",
+      "location": "CIS Lab 2 لجنة رقم 8",
       "duration": 120
     },
     {
       "courseCode": "INF421",
       "courseName": "Mobile Computing \u0026 Development",
       "scheduledAt": "2027-01-13T11:30:00",
-      "location": "Electronics Lab",
+      "location": "Electronics Lab لجنة رقم 9",
       "duration": 120
     },
     {
       "courseCode": "INF415",
       "courseName": "Software Design Patterns",
       "scheduledAt": "2027-01-18T11:30:00",
-      "location": "Class 8",
+      "location": "Class 8 لجنة رقم 8",
       "duration": 120
     }
   ]

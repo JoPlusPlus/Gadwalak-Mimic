@@ -15,28 +15,28 @@
       "courseCode": "CSY420",
       "courseName": "Real Time Systems",
       "scheduledAt": "2027-01-04T11:30:00",
-      "location": "Class 7",
+      "location": "Class 7 كشف 1",
       "duration": 120
     },
     {
       "courseCode": "INF421",
       "courseName": "Mobile Computing \u0026 Development",
       "scheduledAt": "2027-01-13T11:30:00",
-      "location": "Lab B",
+      "location": "Lab B لجنة رقم 1",
       "duration": 120
     },
     {
       "courseCode": "CSC470",
       "courseName": "Internet of Things",
       "scheduledAt": "2027-01-16T11:30:00",
-      "location": "CIS Lab 2",
+      "location": "CIS Lab 2 لجنة رقم 2",
       "duration": 120
     },
     {
       "courseCode": "SCO322",
       "courseName": "Machine Learning",
       "scheduledAt": "2027-01-18T11:30:00",
-      "location": "(2) Genedy Hall",
+      "location": "(2) Genedy Hall لجنة رقم 2",
       "duration": 120
     }
   ]

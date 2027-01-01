@@ -8,35 +8,35 @@
       "courseCode": "SCO411",
       "courseName": "Neural Networks \u0026 Deep Learning",
       "scheduledAt": "2026-12-31T11:30:00",
-      "location": "HP Lab",
+      "location": "HP Lab لجنة رقم 6",
       "duration": 120
     },
     {
       "courseCode": "SCO421",
       "courseName": "Computer Vision",
       "scheduledAt": "2027-01-04T11:30:00",
-      "location": "CIS Lab 1",
+      "location": "CIS Lab 1 لجنة رقم 7",
       "duration": 120
     },
     {
       "courseCode": "SCO433",
       "courseName": "Game Design and Implementation",
       "scheduledAt": "2027-01-09T11:30:00",
-      "location": "HP Lab",
+      "location": "HP Lab لجنة رقم 6",
       "duration": 120
     },
     {
       "courseCode": "SCO422",
       "courseName": "Computational Geometry",
       "scheduledAt": "2027-01-13T11:30:00",
-      "location": "HP Lab",
+      "location": "HP Lab لجنة رقم 6",
       "duration": 120
     },
     {
       "courseCode": "SCO439",
       "courseName": "Quantum Computing",
       "scheduledAt": "2027-01-17T11:30:00",
-      "location": "Software Engineering Lab 1",
+      "location": "Software Engineering Lab 1 لجنة رقم 6",
       "duration": 120
     }
   ]

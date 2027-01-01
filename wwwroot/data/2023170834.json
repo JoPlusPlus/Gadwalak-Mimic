@@ -15,7 +15,7 @@
       "courseCode": "SCO321",
       "courseName": "Digital Signal Processing",
       "scheduledAt": "2027-01-10T11:30:00",
-      "location": "Physics Lab",
+      "location": "Physics Lab لجنة رقم 5",
       "duration": 120
     },
     {
@@ -36,7 +36,7 @@
       "courseCode": "CSY340",
       "courseName": "Microprocessors \u0026 Interfacing",
       "scheduledAt": "2027-01-17T11:30:00",
-      "location": "Physics Lab",
+      "location": "Physics Lab كشف 5",
       "duration": 120
     }
   ]

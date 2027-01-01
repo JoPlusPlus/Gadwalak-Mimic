@@ -8,21 +8,21 @@
       "courseCode": "SCO421",
       "courseName": "Computer Vision",
       "scheduledAt": "2027-01-04T11:30:00",
-      "location": "CIS Lab 7",
+      "location": "CIS Lab 7 لجنة رقم 10",
       "duration": 120
     },
     {
       "courseCode": "SCO433",
       "courseName": "Game Design and Implementation",
       "scheduledAt": "2027-01-09T11:30:00",
-      "location": "CIS Lab 5",
+      "location": "CIS Lab 5 لجنة رقم 8",
       "duration": 120
     },
     {
       "courseCode": "SCO422",
       "courseName": "Computational Geometry",
       "scheduledAt": "2027-01-13T11:30:00",
-      "location": "CIS Lab 5",
+      "location": "CIS Lab 5 لجنة رقم 8",
       "duration": 120
     }
   ]
